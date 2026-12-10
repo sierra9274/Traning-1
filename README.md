@@ -31,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0069-sqrtx](https://github.com/sierra9274/Traning-1/tree/master/0069-sqrtx) |
 | [0189-rotate-array](https://github.com/sierra9274/Traning-1/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/sierra9274/Traning-1/tree/master/0268-missing-number) |
+| [2235-add-two-integers](https://github.com/sierra9274/Traning-1/tree/master/2235-add-two-integers) |
 | [2348-number-of-zero-filled-subarrays](https://github.com/sierra9274/Traning-1/tree/master/2348-number-of-zero-filled-subarrays) |
 ## Bit Manipulation
 |  |
